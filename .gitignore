@@ -1,0 +1,12 @@
+# 构建中间产物
+android/build/
+*.class
+*.dex
+*.keystore
+harmony/**/oh_modules/
+harmony/**/build/
+harmony/.hvigor/
+harmony/.idea/
+harmony/local.properties
+.idea/
+.DS_Store

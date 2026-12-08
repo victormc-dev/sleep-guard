@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "SleepGuard"
+    },
+    {
+      "name": "entry_desc",
+      "value": "Stop background playback after you fall asleep"
+    },
+    {
+      "name": "reason_bg",
+      "value": "Keep sleep detection running in background"
+    },
+    {
+      "name": "a11y_none",
+      "value": ""
+    }
+  ]
+}

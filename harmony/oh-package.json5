@@ -1,0 +1,8 @@
+{
+  "modelVersion": "6.0.0",
+  "name": "sleepguard",
+  "version": "1.0.0",
+  "description": "鸿蒙版睡眠守夜人",
+  "dependencies": {},
+  "devDependencies": {}
+}

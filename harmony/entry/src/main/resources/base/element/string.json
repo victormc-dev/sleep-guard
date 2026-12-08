@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "睡眠守夜人"
+    },
+    {
+      "name": "entry_desc",
+      "value": "检测入睡并尽力停止后台播放"
+    },
+    {
+      "name": "reason_bg",
+      "value": "保持睡眠检测在后台运行"
+    },
+    {
+      "name": "a11y_none",
+      "value": ""
+    }
+  ]
+}
